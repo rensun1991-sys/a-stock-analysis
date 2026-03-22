@@ -1,0 +1,7 @@
+tushare==1.4.25
+pandas==2.3.3
+numpy==2.4.3
+matplotlib==3.10.8
+backtrader==1.9.78.123
+streamlit==1.55.0
+plotly==6.6.0
